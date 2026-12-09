@@ -4,9 +4,9 @@
 
 💼 He desarrollado mi carrera profesional en Indra (Minsait), donde empecé con prácticas y pasé a formar parte del equipo como QA Analyst. Allí me encargué de la automatización integral de pruebas funcionales en entornos web y móviles bajo metodologías BDD con Java, Selenium, Cucumber y Appium, trabajando en proyectos reales para la Administración Pública y gestionando todo el ciclo de incidencias con Jira y Xray.
 
-⚙️ Me especializo en tecnologías como Java, JavaScript, Kotlin, SQL y frameworks como React, Angular y Spring Boot. Además, cuento con conocimientos en Inteligencia Artificial aplicada al testing y a la automatización de flujos y agentes, manteniéndome en constante evolución al ritmo al que avanza la IA para integrar nuevas herramientas y formas de trabajar más eficientes.
+⚙️ Me especializo tanto en automatización de pruebas (Selenium, Cucumber, Appium) como en desarrollo de software con tecnologías como Java, JavaScript, Kotlin, SQL y frameworks como React, Angular y Spring Boot. Además, cuento con conocimientos en Inteligencia Artificial aplicada al testing y a la automatización de flujos y agentes, manteniéndome en constante evolución al ritmo al que avanza la IA para integrar nuevas herramientas y formas de trabajar más eficientes.
 
-📚 Actualmente sigo ampliando mis conocimientos con el Curso de Especialización en Desarrollo de Aplicaciones en Lenguaje Python, complementándolo con otros cursos prácticos y profundizando en la automatización moderna con Playwright.
+📚 Actualmente sigo ampliando mis conocimientos con el Curso de Especialización en Desarrollo de Aplicaciones en Lenguaje Python, complementándolo con otros cursos prácticos, preparando certificaciones oficiales del sector y profundizando en la automatización moderna con Playwright.
 
 🚀 **Enfocado en construir software sólido, automatizar lo repetitivo y asegurar la calidad en cada entrega.**
 
